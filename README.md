@@ -116,6 +116,3 @@ The inactive-user cleanup settings are configured in the server code:
 
 Developed as a Distributed Systems assignment to practice RPC communication, TCP networking, concurrency, synchronization, and client-server architecture using Go.
 
-## License
-
-This project was developed for educational purposes.
